@@ -222,7 +222,7 @@ permalink: /cv/
 </div>
 
 <div class="resume-download">
-    <a href="{{ site.baseurl }}/assets/files/9:26 Alex Shuey Resume.pdf" class="download-button" download>
+    <a href="{{ site.baseurl }}/assets/files/OctoberAlexShueyResume.pdf" class="download-button" download>
         Download Resume (PDF)
     </a>
 </div>

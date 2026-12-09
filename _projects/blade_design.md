@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Blade Design Project"
-subtitle: "AKA: [PLACEHOLDER: fun subtitle]"
+subtitle: "AKA: The Art of the Angle of Attack"
 date: 2026-12-08
 image: assets/images/blade-design/cover.png
 tags: [blades, design, testing]

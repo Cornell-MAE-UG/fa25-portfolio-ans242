@@ -116,6 +116,4 @@ We attribute the gap between prediction and measurement mainly to two things. Fi
 ---
 
 ### My Contribution
-[PLACEHOLDER: What you worked on, such as modeling, CAD, fabrication, testing, or data analysis, and the skills or tools you used.]
-
-[PLACEHOLDER: Optional: what you learned or what you would do differently next time.]
+I developed our testing method for the wind-tunnel experiments. I defined the run procedure of setting each tunnel speed, recording free-spin RPM, then stepping up the brake current to stall while logging RPM, torque and power. I also chose the four test speeds (3.5, 4.0, 4.5 and 5.0 m/s). I assisted with analyzing our data, converting the measurements into tip-speed ratio and power coefficient, and I helped generate the torque-vs-RPM, power-vs-RPM and C_p-vs-TSR plots in MATLAB. I also presented our approach for assessment, and I wrote the performance-assessment and conclusion sections of our final report. Through this project I gained hands-on experience with experimental test design, wind-tunnel testing, and LabVIEW data acquisition. I also practiced comparing measured performance against a design model.

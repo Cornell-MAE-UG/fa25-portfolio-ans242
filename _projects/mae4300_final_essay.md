@@ -2,7 +2,7 @@
 layout: project
 title: "MAE 4300 Final Essay"
 date: 2026-12-11
-image: assets/images/mae4300/cover.png
+image: assets/images/B737.png
 tags: [essay, engineering ethics, society]
 ---
 

@@ -8,9 +8,9 @@ tags: [blades, design, testing]
 ---
 
 ### Project Overview
-[PLACEHOLDER: What the team was asked to design (e.g., turbine/propeller/fan blades), the course or context, and the key requirements or constraints.]
+This project was part of MAE 4272 (Fluids and Heat Transfer Laboratory) at Cornell, where my team of four was asked to design the blades for a small-scale wind turbine. The blades had to be no longer than 6 inches from root to tip and fit a standard 1 inch radius hub. The turbine ran at one fixed angular velocity that our team chose, capped at 2000 rpm. It also had to work in wind that follows a Weibull distribution (k = 5, c = 5), which has a mean of about 4.59 m/s. We designed a NACA 4412 blade with twist and taper using an iterative blade-element method, checked its structure, modeled it in CAD, and then tested a printed blade in the wind tunnel.
 
-[PLACEHOLDER: Why the project mattered: the goal or performance metric being optimized, and how success was judged.]
+The goal was to maximize expected power across that wind distribution, not just at one speed. We used the mean wind speed as our design point and judged success by power output, power coefficient, and how well the wind tunnel results matched our predictions. The blade fit the size constraints and stayed within the brake's torque limit, producing a peak of about 0.26 W and a power coefficient of about 3.5%. It performed best at a lower RPM and tip-speed ratio than the model predicted (about 1200 RPM and a TSR near 5, vs. 1400 RPM and 5.7), which pointed us to what to change in a second design iteration.
 
 <p align="center">
   <img src="{{ site.baseurl }}/assets/images/finalBlade.jpeg" width="70%" alt="Final blade design">
@@ -42,7 +42,7 @@ Our main iteration happened inside the model. We repeated the Reynolds-number lo
          class="project-image"
          style="width:100%;">
     <figcaption style="font-size: 0.85em; color: #777;">
-      [PLACEHOLDER: CAD model]
+      CAD model
     </figcaption>
   </figure>
 
@@ -52,7 +52,7 @@ Our main iteration happened inside the model. We repeated the Reynolds-number lo
          class="project-image"
          style="width:100%;">
     <figcaption style="font-size: 0.85em; color: #777;">
-      [PLACEHOLDER: Cad model showing twist]
+      CAD model showing twist
     </figcaption>
   </figure>
 </div>
@@ -77,7 +77,7 @@ We attribute the gap between prediction and measurement mainly to two things. Fi
        class="project-image"
        style="width:100%;">
   <figcaption style="font-size: 0.85em; color: #777;">
-    [PLACEHOLDER: test setup]
+    Test setup
   </figcaption>
 </figure>
 

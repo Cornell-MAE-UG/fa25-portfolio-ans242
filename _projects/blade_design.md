@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "Blade Design Project"
+title: "Wind Turbine Blade Design Project"
 subtitle: "AKA: The Art of the Angle of Attack"
 date: 2026-12-08
 image: assets/images/windBlades.jpeg

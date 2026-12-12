@@ -3,7 +3,7 @@ layout: project
 title: "Blade Design Project"
 subtitle: "AKA: The Art of the Angle of Attack"
 date: 2026-12-08
-image: assets/images/blade-design/cover.png
+image: assets/images/windBladeThumbnail.jpeg
 tags: [blades, design, testing]
 ---
 
@@ -13,7 +13,7 @@ tags: [blades, design, testing]
 [PLACEHOLDER: Why the project mattered: the goal or performance metric being optimized, and how success was judged.]
 
 <p align="center">
-  <img src="{{ site.baseurl }}/assets/images/blade-design/final-blade.png" width="70%" alt="Final blade design">
+  <img src="{{ site.baseurl }}/assets/images/finalBlade.jpeg" width="70%" alt="Final blade design">
 </p>
 
 ---
@@ -72,7 +72,7 @@ The blade reached a peak measured power of about 0.26 W, at 5.03 m/s, and a maxi
 We attribute the gap between prediction and measurement mainly to two things. First, the model assumed negligible losses and two-dimensional airfoil behavior, which is optimistic for a small blade at low Reynolds numbers. Second, we had trouble starting the rotation at low wind speeds, and the 5.03 m/s data showed a small dip in torque and power.
 
 <figure style="width:60%; margin:0 auto; text-align:center;">
-  <img src="{{ site.baseurl }}/assets/images/blade-design/test-setup.png"
+  <img src="{{ site.baseurl }}/assets/images/windBladeThumbnail.jpeg"
        alt="Test setup"
        class="project-image"
        style="width:100%;">

@@ -3,7 +3,7 @@ layout: project
 title: "Blade Design Project"
 subtitle: "AKA: The Art of the Angle of Attack"
 date: 2026-12-08
-image: assets/images/windBladeThumbnail.jpeg
+image: assets/images/windBlades.jpeg
 tags: [blades, design, testing]
 ---
 

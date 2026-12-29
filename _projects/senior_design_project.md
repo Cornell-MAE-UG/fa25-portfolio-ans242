@@ -3,7 +3,7 @@ layout: project
 title: "Compact Wind Tunnel Thrust Rig for RC Propulsion Testing"
 subtitle: "AKA: A Lot of Engineering for a Little Propeller"
 date: 2026-12-29
-image: assets/images/fig11_rig_at_tunnel_exit.png
+image: assets/images/fig04_cad_side_view.png
 tags: [thrust, testing, wind tunnel]
 ---
 

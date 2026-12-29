@@ -199,39 +199,70 @@ permalink: /cv/
   </ul>
 </div>
 
-<h2>SKILLS & INTERESTS</h2>
+<h2>SKILLS &amp; ACTIVITIES</h2>
+
 <div class="item">
-  <div class="left"><strong>Skills</strong></div>
+  <div class="left"><strong>CAD &amp; Simulation</strong></div>
   <ul>
-    <li>CAD & Component Design (SOLIDWORKS, Autodesk Fusion 360)</li>
-    <li>MATLAB</li>
-    <li>Design for Manufacturing (DFM)</li>
-    <li>Prototyping & 3D Prototyping</li>
-    <li>Machining (Mill, Lathe)</li>
-    <li>Soldering</li>
-    <li>Arduino</li>
-    <li>National Instruments DAQ</li>
-    <li>Load Cells & Experimental Instrumentation</li>
-    <li>Pilot Training</li>
-    <li>eCalc</li>
-    <li>Structured Problem Solving</li>
-    <li>Technical Leadership & Team Collaboration</li>
-    <li>Public Speaking & Tutoring</li>
+    <li>SOLIDWORKS</li>
+    <li>Autodesk Fusion 360</li>
+    <li>ANSYS Fluent</li>
+    <li>ANSYS Mechanical</li>
+    <li>XFoil</li>
+    <li>FEA (Linear Static Structural Analysis)</li>
   </ul>
 </div>
 
 <div class="item">
-  <div class="left"><strong>Interests</strong></div>
+  <div class="left"><strong>Programming &amp; Analysis</strong></div>
   <ul>
-    <li>Flying/Aviation</li>
-    <li>Electric Aircraft Development</li>
-    <li>Sustainability</li>
-    <li>Space Exploration</li>
+    <li>MATLAB</li>
+    <li>Python</li>
+    <li>LabVIEW</li>
+    <li>eCalc</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="left"><strong>Hardware &amp; Test</strong></div>
+  <ul>
+    <li>Arduino</li>
+    <li>National Instruments DAQ</li>
+    <li>Load Cells</li>
+    <li>Data Acquisition</li>
+    <li>Experimental Testing</li>
+    <li>Wiring</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="left"><strong>Fabrication</strong></div>
+  <ul>
+    <li>Soldering</li>
+    <li>PCB Assembly</li>
+    <li>3D Printing</li>
+    <li>Machining (Mill, Lathe)</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="left"><strong>Other</strong></div>
+  <ul>
+    <li>Pilot Training</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="left"><strong>Activities</strong></div>
+  <ul>
+    <li>Society of Women Engineers (Outreach Committee Coordinator)</li>
+    <li>Cornell Engineering Ambassador</li>
+    <li>Women of Aeronautics and Astronautics</li>
   </ul>
 </div>
 
 <div class="resume-download">
-    <a href="{{ site.baseurl }}/assets/files/OctoberAlexShueyResume.pdf" class="download-button" download>
+    <a href="{{ site.baseurl }}/assets/files/DecemberAlexShueyResume.pdf" class="download-button" download>
         Download Resume (PDF)
     </a>
 </div>

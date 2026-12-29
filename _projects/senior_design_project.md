@@ -8,6 +8,9 @@ tags: [thrust, testing, wind tunnel]
 ---
 
 
+This was my Cornell mechanical and aerospace engineering senior design project, completed in the Fall of 2026. This was a solo project, advised by Professor Perrine Pepiot.
+
+On the bench, the motor and propeller I tested pushed about 870 g. In a 15 m/s airstream, the same setup pushed about 570 g, a drop of 34%. That gap is why I built this rig. Design Build Fly teams have to choose motors and propellers before the plane ever flies, and a static thrust test can't tell you how much thrust disappears once the aircraft is moving.
 
 <figure style="width:70%; margin:0 auto; text-align:center;">
   <img src="{{ site.baseurl }}/assets/images/fig11_rig_at_tunnel_exit.png"
@@ -18,10 +21,6 @@ tags: [thrust, testing, wind tunnel]
     Figure 1: The rig mounted at the exit of the Burgundy Blue wind tunnel
   </figcaption>
 </figure>
-
-This was my Cornell mechanical and aerospace engineering senior design project, completed in the Fall of 2026. This was a solo project, advised by Professor Perrine Pepiot.
-
-On the bench, the motor and propeller I tested pushed about 870 g. In a 15 m/s airstream, the same setup pushed about 570 g, a drop of 34%. That gap is why I built this rig. Design Build Fly teams have to choose motors and propellers before the plane ever flies, and a static thrust test can't tell you how much thrust disappears once the aircraft is moving.
 
 The rig sits in the exit of Cornell's Burgundy Blue wind tunnel, a 12 in by 12 in opening, and measures propellers from 7 to 9 in across 0 to 15 m/s. The hard part was making sure the load cell saw thrust and nothing else. My first idea held the motor from a load cell on a heavy base, which meant the cell also carried the motor's weight. Hanging the motor from a linear rail fixed that: the rail takes the weight and side loads, and a bar-type load cell is the only thing restraining the motor along the thrust axis. Axial load cells sensitive enough for this range were too expensive, so I switched to a bending-beam cell that cost about $10. Put simply, it reads thrust directly, with none of the pivot-arm conversion our team's old wooden rig needs.
 

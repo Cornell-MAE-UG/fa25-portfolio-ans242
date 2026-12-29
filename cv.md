@@ -16,6 +16,15 @@ permalink: /cv/
   Bachelor of Science in Mechanical Engineering May 2027, Masters of Engineering in Aerospace Engineering Dec 2027 <br>
 </div>
 
+<div class="item">
+  <div class="item-header">
+    <div class="left"><strong>Technical University of Denmark (DTU), Kongens Lyngby, Denmark</strong></div>
+    <div class="date">Spring 2026</div>
+  </div>
+  <div class="role">Exchange Semester<br></div>
+  Coursework: Heat and Mass Transfer, Space Systems Engineering, Marine and Ocean Engineering, Sustainable Entrepreneurship, Statistics <br>
+</div>
+
 ## EXPERIENCE
 <div class="item">
 

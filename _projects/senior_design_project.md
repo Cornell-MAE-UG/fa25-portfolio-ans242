@@ -68,3 +68,11 @@ Most of the rig is 3D printed in PETG. FEA in Fusion gave the motor backplate a 
 </figure>
 
 **Tools and skills:** Fusion (CAD and FEA), 3D printing, MATLAB, load cell calibration and uncertainty analysis, ESC/LiPo wiring, wind tunnel testing.
+
+<div class="resume-download" style="text-align:center; margin-top: 20px;">
+  <a href="{{ site.baseurl }}/assets/files/Senior_Design_Report_Alex_Shuey.pdf"
+     class="download-button"
+     download>
+    Download the Full Report (PDF)
+  </a>
+</div>

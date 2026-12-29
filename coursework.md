@@ -6,7 +6,16 @@ permalink: /coursework/
 
 ## Senior Year
 
-**Coming Up... Fall 2026**
+**Coming up... Spring 2027**
+- **MAE 3780:** Mechatronics
+- **MAE 5020:** Wind Power
+- **MAE 5070:** Dynamics of Flight Vehicles
+- **MAE 5230:** Intermediate Fluid Dynamics with CFD
+- **MAE 5469:** Energy Seminar II
+- **MAE 5510:** Propulsion of Aircraft and Rockets
+- **PE 1651:** Introduction to Outdoor Rock Climbing
+
+**Fall 2026**
 - **MAE 4272:** Fluids and Heat Transfer Laboratory
 - **MAE 4300:** Engineers and Society
 - **PHYS 2214:** Physics III: Oscillations, Waves, and Quantum Physics

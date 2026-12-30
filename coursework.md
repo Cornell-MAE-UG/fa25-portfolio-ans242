@@ -23,6 +23,8 @@ permalink: /coursework/
 - **ARKEO 3090:** Introduction to Dendrochronology
 - **PE 1545:** Beginning Figure Skating
 
+---
+
 ## Junior Year
 
 **Spring 2026 (Exchange semester at the Technical University of Denmark)**
